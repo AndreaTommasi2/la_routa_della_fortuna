@@ -11,6 +11,14 @@ npm run dev
 
 Apri l'indirizzo mostrato da Vite (in genere http://localhost:5173).
 
+## Pubblicazione su GitHub Pages
+
+1. Nelle impostazioni del repository, apri **Settings → Pages** e imposta la sorgente su **GitHub Actions**.
+2. Fai push del branch `main`: il workflow pubblica automaticamente il contenuto di `dist`.
+3. Dopo il completamento del workflow, la webapp sarà disponibile su [GitHub Pages](https://andreatommasi2.github.io/la_routa_della_fortuna/).
+
+I push successivi su `main` aggiornano automaticamente la webapp.
+
 ## MVP
 
 - Inserimento segreto di categoria e frase
